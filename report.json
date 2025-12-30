@@ -1,0 +1,48 @@
+{
+    "target": "https://vishal-dogra.vercel.app",
+    "scan_time": "2025-12-30 12:31:22.999502",
+    "vulnerabilities": [
+        {
+            "name": "Time-Based SQL Injection",
+            "severity": "High",
+            "description": "Response delay indicates time-based SQL injection",
+            "evidence": "' OR '1'='1"
+        },
+        {
+            "name": "Time-Based SQL Injection",
+            "severity": "High",
+            "description": "Response delay indicates time-based SQL injection",
+            "evidence": "'--"
+        },
+        {
+            "name": "Time-Based SQL Injection",
+            "severity": "High",
+            "description": "Response delay indicates time-based SQL injection",
+            "evidence": "\" OR \"1\"=\"1"
+        },
+        {
+            "name": "Time-Based SQL Injection",
+            "severity": "High",
+            "description": "Response delay indicates time-based SQL injection",
+            "evidence": "' OR SLEEP(5)--"
+        },
+        {
+            "name": "Security Misconfiguration",
+            "severity": "Medium",
+            "description": "Missing security HTTP header",
+            "evidence": "X-Frame-Options"
+        },
+        {
+            "name": "Security Misconfiguration",
+            "severity": "Medium",
+            "description": "Missing security HTTP header",
+            "evidence": "Content-Security-Policy"
+        },
+        {
+            "name": "Security Misconfiguration",
+            "severity": "Medium",
+            "description": "Missing security HTTP header",
+            "evidence": "X-Content-Type-Options"
+        }
+    ]
+}
